@@ -8,6 +8,10 @@ trimAl trims multiple sequence alignments, converts alignment formats and report
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+trimAl 1.5.1 provides three offline commands. Name `trimal` for alignment trimming, `readal` for format inspection and conversion or `statal` for alignment statistics. The upstream research scripts are outside the supported command set.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
