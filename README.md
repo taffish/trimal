@@ -8,7 +8,7 @@ trimAl is developed by the [trimAl project](https://trimal.readthedocs.io). [TAF
 
 **TAFFISH Tool** · `trimal` · `1.5.1-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/trimal/1.5.1-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/trimal/1.5.1-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/trimal) and [GHCR](https://github.com/taffish/trimal/pkgs/container/trimal).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
