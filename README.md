@@ -2,9 +2,14 @@
 
 trimAl trims multiple sequence alignments, converts alignment formats and reports summary statistics.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+trimAl is developed by the [trimAl project](https://trimal.readthedocs.io). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `trimal` · `1.5.1-r1` · [Upstream](https://trimal.readthedocs.io) · [TAFFISH Hub](https://taffish.github.io/en/apps/trimal/1.5.1-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `trimal` · `1.5.1-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/trimal/1.5.1-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/trimal) and [GHCR](https://github.com/taffish/trimal/pkgs/container/trimal).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
